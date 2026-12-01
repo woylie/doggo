@@ -59,7 +59,7 @@ defmodule Demo.MixProject do
       {:gettext, "1.0.2"},
       {:heroicons, "0.5.7"},
       {:jason, "1.4.5"},
-      {:lazy_html, "== 0.1.13", only: :test},
+      {:lazy_html, "== 0.1.14", only: :test},
       {:phoenix, "== 1.8.16"},
       {:phoenix_html, "4.4.0"},
       {:phoenix_live_reload, "== 1.7.0", only: :dev},
