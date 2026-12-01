@@ -53,7 +53,7 @@ defmodule Demo.MixProject do
     [
       {:bandit, "== 1.14.1"},
       {:credo, "== 1.7.19", runtime: false, only: [:dev, :test]},
-      {:dialyxir, "1.4.8", runtime: false, only: [:dev, :test]},
+      {:dialyxir, "== 1.4.9", runtime: false, only: [:dev, :test]},
       {:doggo, path: ".."},
       {:floki, "== 0.38.5", only: :test},
       {:gettext, "1.0.2"},
