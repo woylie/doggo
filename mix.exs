@@ -69,7 +69,7 @@ defmodule Doggo.MixProject do
     [
       {:credo, "== 1.7.19", runtime: false, only: [:dev, :test]},
       {:dialyxir, "1.4.8", runtime: false, only: [:dev, :test]},
-      {:ex_doc, "0.40.4", only: :dev, runtime: false},
+      {:ex_doc, "== 0.40.5", only: :dev, runtime: false},
       {:excoveralls, "0.18.5", runtime: false, only: [:test]},
       {:floki, "== 0.38.5", only: :test},
       {:lazy_html, "== 0.1.13", only: :test},
