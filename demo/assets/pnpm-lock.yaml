@@ -172,8 +172,8 @@ importers:
         specifier: link:../..
         version: link:../..
       phoenix:
-        specifier: 1.8.16
-        version: 1.8.16
+        specifier: 1.8.17
+        version: 1.8.17
       phoenix_html:
         specifier: link:../deps/phoenix_html
         version: link:../deps/phoenix_html
@@ -1189,8 +1189,8 @@ packages:
   path-parse@1.0.7:
     resolution: {integrity: sha512-LDJzPVEEEPR+y48z93A0Ed0yXb8pAByGWo/k5YYdYgpY2/2EsOsksJrq7lOHxryrVOn1ejG6oAp8ahvOIQD8sw==}
 
-  phoenix@1.8.16:
-    resolution: {integrity: sha512-bNNJkYBnES2MHo8XjBg6ROK7iU7FeYfkANpTnYzh2ecOipI+8ZF1wiiWdvqv2YfV4MVb9yFJBE2BPF+RXgXXuw==}
+  phoenix@1.8.17:
+    resolution: {integrity: sha512-lu+Cnz+o6QGG3rmTg4rAJbnBLSEjKDTtkD3PeTC3DLBP0zjBfEmQ7yOZniMTRpmMowlrUVRfoC693xxv+Yqa4Q==}
 
   phoenix_live_view@1.2.13:
     resolution: {integrity: sha512-HsDIXeM5R6p8ZBrcND6qZm5LtWnmp3pVF4K+zqBRsvEpL7CWPr7brJQyFXhuGhU5LuyEtOk8E2sFkomR6lz2Kw==}
@@ -2629,7 +2629,7 @@ snapshots:
 
   path-parse@1.0.7: {}
 
-  phoenix@1.8.16: {}
+  phoenix@1.8.17: {}
 
   phoenix_live_view@1.2.13: {}
 

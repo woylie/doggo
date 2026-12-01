@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@woylie/doggo": "link:../..",
-    "phoenix": "1.8.16",
+    "phoenix": "1.8.17",
     "phoenix_html": "link:../deps/phoenix_html",
     "phoenix_live_view": "1.2.13",
     "topbar": "^3.0.1"
